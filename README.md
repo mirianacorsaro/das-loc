@@ -42,7 +42,7 @@ After download, place files as shown in the tree.
 
 ## Notebooks
 
-Use [das-spp-example.ipynb](https://github.com/mirianacorsaro/das-loc/blob/master/das-loc_example.ipynb) for interactive inference. The notebook demonstrates how to:
+Use [das-loc_example.ipynb](https://github.com/mirianacorsaro/das-loc/blob/master/das-loc_example.ipynb) for interactive inference. The notebook demonstrates how to:
 - Load a trained checkpoint
 - Run single-event or batch inference
 - Visualize DAS with predicted localization and magnitude
