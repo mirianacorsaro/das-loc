@@ -1,6 +1,6 @@
 # DAS-LOC
 
-PyTorch implementation of DAS-LOC for earthquake localization and magnitude estimation on DAS (Distributed Acoustic Sensing) data. DAS-LOC is based on Vison Language Transformer.
+PyTorch implementation of DAS-LOC for earthquake localization and magnitude estimation on DAS (Distributed Acoustic Sensing) data. DAS-LOC is based on multimodal Transformer.
 
 <p align="center">
   <img height="350" alt="image" src="https://github.com/user-attachments/assets/aa0e21d5-e570-48a7-a305-72543ee64f5d" />
